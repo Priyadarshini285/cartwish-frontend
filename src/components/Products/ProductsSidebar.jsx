@@ -1,6 +1,7 @@
 import React from "react";
 
 import "./ProductsSidebar.css";
+import config from "../../config.json";
 
 import LinkwithIcon from "../Navbar/LinkwithIcon";
 import useData from "../../Hooks/useData";
@@ -24,7 +25,7 @@ const ProductsSidebar = () => {
               id={category._id}
               title={category.name}
               link={`/products?category=${category.name}`}
-              emoji={"http://localhost:5000/category/${category.image}"}
+              emoji={`${config.backendURL}/category/${category.image}`}
               sidebar={true}
             />
           ))}
